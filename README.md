@@ -14,11 +14,9 @@ Projeto Integrador · Fundamentos da Web (HTML, CSS e JavaScript) · UNICID
 **Pata Amiga** (ONG fictícia): combate a fome e o abandono de cães e gatos, com pontos de
 alimentação, cuidados veterinários e adoção responsável.
 
-## Integrantes
+## Integrante
 - Victor Sousa dos Anjos
-- _(nome do integrante)_
-- _(nome do integrante)_
-- _(nome do integrante)_
+
 
 ## Objetivo
 Divulgar a causa da ONG, apresentar seus projetos e mostrar como a comunidade pode ajudar
