@@ -1,4 +1,12 @@
-# Pata Amiga — Site institucional de ONG
+<!-- topo:inicio -->
+<p align="center">
+  <img src="./.github/readme/banner.svg" alt="Pata Amiga — Site da ONG fictícia Pata Amiga, contra a fome e o abandono de pets." width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-1f2328?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-1f2328?style=for-the-badge&logo=css3&logoColor=white" alt="CSS"/> <img src="https://img.shields.io/badge/JavaScript-1f2328?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/>
+</p>
+<!-- topo:fim -->
 
 Projeto Integrador · Fundamentos da Web (HTML, CSS e JavaScript) · UNICID
 
